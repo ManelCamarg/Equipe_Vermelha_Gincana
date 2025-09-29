@@ -1,0 +1,312 @@
+/* CSS Final com todas as funcionalidades */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background: #f0f0f0;
+  color: #333;
+}
+
+/* --- HEADER --- */
+header {
+  background: #781716;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header nav a {
+    text-decoration: none;
+    color: #f9f9f9;
+    margin: 0 10px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+header nav a:hover {
+    background-color: #dc852e;
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-titulo .img1 {
+    width: 60px;
+    height: 60px;
+}
+
+main {
+  padding: 20px;
+  margin-top: 70px;
+}
+
+/* --- SEÇÕES --- */
+main section {
+  background: white;
+  border: 2px solid #dc852e;
+  border-radius: 8px;
+  padding: 50px 40px;
+  margin: 25px auto;
+  max-width: 95%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* --- SEÇÃO INÍCIO --- */
+#inicio {
+    background: #781716;
+    color: white;
+}
+
+#inicio .logo-principal {
+    width: clamp(250px, 40vw, 350px);
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 20px;
+}
+
+#inicio h1 {
+    font-size: clamp(3rem, 8vw, 5rem);
+    color: white;
+    font-weight: 900;
+}
+
+/* --- FONTES E TEXTOS --- */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 1.5em;
+}
+
+h2 {
+  color: #781716;
+  font-size: 2.8em;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h3 {
+  color: #dc852e;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+p, li {
+    font-size: 1.2em;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* --- SEÇÕES DE LÍDERES --- */
+.lider-section {
+    padding: 60px 5%;
+}
+
+.lider-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+}
+
+.lider-foto {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #dc852e;
+}
+
+.lider-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.lider-info h2 {
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+.lider-info h3 {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.lider-info p {
+    text-align: left;
+}
+
+.lider-reverse .lider-content {
+    flex-direction: row-reverse;
+}
+
+/* --- GRITO DE GARRA E PERSONAGEM --- */
+.grito-container, .personagem-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.grito-texto, .personagem-texto {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+    font-size: 1.3em;
+}
+
+.grito-imagem, .personagem-imagem {
+    flex: 1;
+    min-width: 300px; /* Ajustado para melhor responsividade */
+    max-width: 400px;
+}
+
+figcaption {
+  font-size: 1em;
+  color: #555;
+  margin-top: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+/* --- CARROSSEL DE IMAGENS --- */
+.carousel {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.carousel-track-container {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.carousel-track {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    transition: transform 250ms ease-in;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    position: relative;
+}
+
+.carousel-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+.carousel-button img {
+    width: 32px;
+    background-color: rgba(120, 23, 22, 0.7); /* Fundo semi-transparente */
+    border-radius: 50%; /* Deixa o fundo redondo */
+    padding: 4px;
+}
+
+.carousel-button--left {
+    left: -40px;
+}
+
+.carousel-button--right {
+    right: -40px;
+}
+
+.carousel-nav {
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.carousel-indicator {
+    border: 0;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    background: rgba(0,0,0,0.3);
+    margin: 0 8px;
+    cursor: pointer;
+}
+
+.carousel-indicator.current-slide {
+    background: #781716;
+}
+
+
+footer {
+  background: #781716;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer p {
+  color: #ffffff;
+}
+
+/* --- ANIMAÇÕES DE ENTRADA --- */
+.animated {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animated.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
